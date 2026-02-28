@@ -1,0 +1,31 @@
+patient_id,condition_id,snomed_code,condition_display,clinical_status,onset_date
+62e73ad7-5da9-488e-ab54-682632dda7e9,6714942b-5949-4547-8e4e-61b71b89987b,73211009,Diabetes mellitus,active,2017-09-24
+d9408bec-b818-4e77-917c-0bb45730853a,6ebcd334-c491-4306-b5d8-094d386a249c,73211009,Diabetes mellitus,active,2022-10-10
+d9408bec-b818-4e77-917c-0bb45730853a,eb05b314-2624-4f3a-a4cd-dc69370e9eb8,195967001,Asthma,active,2019-04-15
+377dc2c5-679b-4028-b318-2d08e18e4e65,f1a7e5d1-89df-439f-8aeb-58ddb4385c51,22298006,Myocardial infarction,active,2025-03-20
+377dc2c5-679b-4028-b318-2d08e18e4e65,35e48661-1631-478c-ac7f-d7914f5c8c71,38341003,Hypertensive disorder,active,2016-08-26
+4e51ca91-8967-4597-b7e3-7fa64656f58e,1bea4582-7ece-47fe-a7a7-b77694337325,195967001,Asthma,active,2019-04-14
+695a0f1d-449f-426a-a83d-69e7ff152438,43ac5b48-8a98-4abd-bd44-9e42d1defe21,13645005,Chronic obstructive lung disease,active,2023-11-05
+695a0f1d-449f-426a-a83d-69e7ff152438,e2c572b2-461a-42d8-9f05-0221457d4a31,22298006,Myocardial infarction,active,2019-10-21
+695a0f1d-449f-426a-a83d-69e7ff152438,7b087f42-e0a4-4a41-9026-d7606efd6930,73211009,Diabetes mellitus,active,2025-08-14
+9843e90b-50f0-4482-9c0a-747d4457c23b,824e5fc9-df92-4018-a559-4ecd71612a9b,38341003,Hypertensive disorder,active,2017-09-24
+e23cfe48-01bf-45cd-b395-8e219bb2bfa5,26397f19-17fe-4b7c-b9d4-f9ffd7da2102,13645005,Chronic obstructive lung disease,active,2017-12-17
+3440ce87-7cc1-4ca7-ab41-17f437aa9bc9,3abad028-ce3b-44f6-8554-1aef00995b90,195967001,Asthma,active,2016-03-15
+260822a4-0465-4de5-8ea7-a78af9ebdcbe,cc3cb17b-7b01-472c-a8b3-afa6ef54e09a,44054006,Diabetes mellitus type 2,active,2020-03-27
+260822a4-0465-4de5-8ea7-a78af9ebdcbe,6511f2a6-598e-4c07-a276-1cfd3b4d2c34,13645005,Chronic obstructive lung disease,active,2026-01-08
+f186436c-17f3-4f8c-a55d-cde725fe8e50,943c2672-073c-4ed6-b685-1d19b3b3cd36,73211009,Diabetes mellitus,active,2024-08-20
+f186436c-17f3-4f8c-a55d-cde725fe8e50,9c99d174-e467-4b04-8f5d-ffaa6b267f20,22298006,Myocardial infarction,active,2024-05-08
+2096a10d-0d86-43dd-83c6-7ba1a7974c46,f2087bdc-d05b-496d-bc73-3f51b059cee8,22298006,Myocardial infarction,active,2016-03-31
+2096a10d-0d86-43dd-83c6-7ba1a7974c46,3fffd229-b832-4ef6-b2d1-c512fab23995,73211009,Diabetes mellitus,active,2016-12-17
+2096a10d-0d86-43dd-83c6-7ba1a7974c46,946a5eaf-7ad9-4a5d-944d-33612547354a,13645005,Chronic obstructive lung disease,active,2024-02-08
+83992e07-dbde-415d-bae1-ad0e4823e67e,9aac28c5-41a8-4695-a91f-3445eabeb2d2,195967001,Asthma,active,2025-03-22
+83992e07-dbde-415d-bae1-ad0e4823e67e,e721920d-bc6a-4069-aeab-2a47e35e5a19,73211009,Diabetes mellitus,active,2020-09-24
+83992e07-dbde-415d-bae1-ad0e4823e67e,826448dd-dcbe-4fa3-ac2f-b11209e1ed73,13645005,Chronic obstructive lung disease,active,2018-04-20
+ed17a2ad-067d-4378-9021-23f3b6c1ac70,a8789371-695b-444f-ac2f-d33efb6bd4ab,73211009,Diabetes mellitus,active,2022-03-07
+b9627cb7-a4c6-4770-9b21-2dcc12c0e323,899c2b20-96b7-4474-a2d9-b9a3929babd8,195967001,Asthma,active,2021-08-12
+50bbf82e-28f7-4016-a848-1ad89df964cf,21ca1107-6a50-42e1-bfa4-fbce756fb034,44054006,Diabetes mellitus type 2,active,2022-08-30
+2d802662-35d1-45d4-b1ba-621d9008dd90,6bfed60b-1fcf-4aac-bed0-20239a468234,13645005,Chronic obstructive lung disease,active,2025-10-31
+03d5bd3e-23e0-42eb-9743-5c06221d436d,e8a9b5fd-8447-4858-ad1b-17f2273c0fe1,38341003,Hypertensive disorder,active,2020-08-09
+5376a6be-3c44-4f6c-b656-6dc42099dac2,843e28f1-bed6-414c-9640-b88c114375fa,38341003,Hypertensive disorder,active,2019-05-13
+99bba5ef-025f-4a38-acf3-91353c6f00bb,58002d1a-e04d-4d6e-9214-514bfc28c67b,13645005,Chronic obstructive lung disease,active,2022-05-16
+eb2c8481-cdba-43a3-bfee-7ba40eee055c,20c14d2a-0a2c-499d-848b-113b3b51c26a,38341003,Hypertensive disorder,active,2024-10-24

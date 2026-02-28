@@ -1,0 +1,61 @@
+patient_id,observation_id,loinc_code,obs_display,edc_field,value,unit,effective_date,status
+62e73ad7-5da9-488e-ab54-682632dda7e9,fd9778d1-0eae-4d34-85a1-8367e359d45d,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,9.6,%,2024-06-12,final
+62e73ad7-5da9-488e-ab54-682632dda7e9,819bc914-52c3-41b7-9638-89aee23d600a,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,28.7,mL/min/{1.73_m2},2025-09-09,final
+62e73ad7-5da9-488e-ab54-682632dda7e9,761dd1fc-05c0-4abf-925b-621869d46b24,8480-6,Systolic blood pressure,systolic_bp_mmhg,92.9,mm[Hg],2025-05-06,final
+d9408bec-b818-4e77-917c-0bb45730853a,c92817a1-e1ca-4920-8a8d-d2c79a6d4861,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,10.2,%,2024-03-06,final
+d9408bec-b818-4e77-917c-0bb45730853a,e032618f-8e75-49e7-815f-671faa2c795a,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,89.8,mL/min/{1.73_m2},2024-08-10,final
+d9408bec-b818-4e77-917c-0bb45730853a,15048422-8310-4f43-ace7-0fb10b712e09,8480-6,Systolic blood pressure,systolic_bp_mmhg,115.0,mm[Hg],2025-02-11,final
+377dc2c5-679b-4028-b318-2d08e18e4e65,9daa41f5-51f1-4dfd-9ed5-90e530ccca7a,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,8.5,%,2025-06-13,final
+377dc2c5-679b-4028-b318-2d08e18e4e65,77a936f3-3adf-4ae0-998d-eed1d93bdac0,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,27.9,mL/min/{1.73_m2},2025-03-22,final
+377dc2c5-679b-4028-b318-2d08e18e4e65,42d1b11a-7918-4ef3-9737-821fe716c28a,8480-6,Systolic blood pressure,systolic_bp_mmhg,164.6,mm[Hg],2024-12-25,final
+4e51ca91-8967-4597-b7e3-7fa64656f58e,81c08e6a-e130-4bdd-b931-95f0ba8f291b,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,9.3,%,2025-06-07,final
+4e51ca91-8967-4597-b7e3-7fa64656f58e,a902d47f-e418-4ca3-98fb-e04bb44abdc8,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,36.3,mL/min/{1.73_m2},2025-03-08,final
+4e51ca91-8967-4597-b7e3-7fa64656f58e,bd46cd72-fcd8-4268-9b3b-316e0ac736aa,8480-6,Systolic blood pressure,systolic_bp_mmhg,108.9,mm[Hg],2025-02-26,final
+695a0f1d-449f-426a-a83d-69e7ff152438,8d168e20-4889-4741-826e-db8e4bb23a09,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,6.2,%,2024-04-26,final
+695a0f1d-449f-426a-a83d-69e7ff152438,d9858089-37f0-44be-acbc-e720c95b43e3,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,100.5,mL/min/{1.73_m2},2024-04-01,final
+695a0f1d-449f-426a-a83d-69e7ff152438,964dda55-5388-4a87-9e9a-410a0ff73877,8480-6,Systolic blood pressure,systolic_bp_mmhg,114.1,mm[Hg],2025-04-14,final
+9843e90b-50f0-4482-9c0a-747d4457c23b,809d3b94-32ca-47ee-9226-bf8c9c07d08d,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,10.1,%,2024-11-07,final
+9843e90b-50f0-4482-9c0a-747d4457c23b,882ab1da-941e-48a7-8244-94cdef8db6b1,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,46.3,mL/min/{1.73_m2},2025-09-02,final
+9843e90b-50f0-4482-9c0a-747d4457c23b,42528016-52ee-4187-b5b5-39327cebc453,8480-6,Systolic blood pressure,systolic_bp_mmhg,128.6,mm[Hg],2025-10-19,final
+e23cfe48-01bf-45cd-b395-8e219bb2bfa5,d18f0332-6252-4722-abd9-1c1028904775,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,7.7,%,2026-01-25,final
+e23cfe48-01bf-45cd-b395-8e219bb2bfa5,9c785bab-ac1e-4114-ae43-281313e29fcd,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,58.5,mL/min/{1.73_m2},2024-05-04,final
+e23cfe48-01bf-45cd-b395-8e219bb2bfa5,90becab0-2cbe-476e-b8e6-7020f59c23d3,8480-6,Systolic blood pressure,systolic_bp_mmhg,179.7,mm[Hg],2025-10-31,final
+3440ce87-7cc1-4ca7-ab41-17f437aa9bc9,a1c8226f-44f3-4c38-8e44-e856d368f256,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,11.8,%,2024-11-24,final
+3440ce87-7cc1-4ca7-ab41-17f437aa9bc9,6e5c4c91-ef51-4c8e-a8ce-58d8708092d5,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,70.8,mL/min/{1.73_m2},2024-08-29,final
+3440ce87-7cc1-4ca7-ab41-17f437aa9bc9,2ee7131b-befc-4ae4-8d85-a84261645ccb,8480-6,Systolic blood pressure,systolic_bp_mmhg,168.3,mm[Hg],2024-06-16,final
+260822a4-0465-4de5-8ea7-a78af9ebdcbe,34112770-7655-48c5-ab5d-15b0d35e0caa,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,6.3,%,2025-01-08,final
+260822a4-0465-4de5-8ea7-a78af9ebdcbe,bb5049a6-c242-4d6c-8f7e-94f9e8dbbea8,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,107.8,mL/min/{1.73_m2},2024-11-01,final
+260822a4-0465-4de5-8ea7-a78af9ebdcbe,37c078f9-b8ee-4923-8114-546906caf209,8480-6,Systolic blood pressure,systolic_bp_mmhg,97.7,mm[Hg],2024-05-19,final
+f186436c-17f3-4f8c-a55d-cde725fe8e50,720661b4-8757-48aa-97c9-e8c38a8e766f,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,6.0,%,2026-02-04,final
+f186436c-17f3-4f8c-a55d-cde725fe8e50,f49d868b-b182-4805-85ce-266fb096b0a9,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,59.9,mL/min/{1.73_m2},2025-01-13,final
+f186436c-17f3-4f8c-a55d-cde725fe8e50,daf85531-1719-4ab4-8570-fa1678f36dd7,8480-6,Systolic blood pressure,systolic_bp_mmhg,148.5,mm[Hg],2026-01-16,final
+2096a10d-0d86-43dd-83c6-7ba1a7974c46,256995ac-8cc2-4695-b982-ac725beb0d9c,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,4.9,%,2025-12-06,final
+2096a10d-0d86-43dd-83c6-7ba1a7974c46,989be0a6-3313-4bcb-be36-83b35f564578,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,110.5,mL/min/{1.73_m2},2024-05-08,final
+2096a10d-0d86-43dd-83c6-7ba1a7974c46,929fa076-7972-4de4-ab91-9d68c4c288bc,8480-6,Systolic blood pressure,systolic_bp_mmhg,96.4,mm[Hg],2025-02-01,final
+83992e07-dbde-415d-bae1-ad0e4823e67e,6d52563d-dbec-4cc1-a024-5a79e9b1eda3,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,5.2,%,2024-06-04,final
+83992e07-dbde-415d-bae1-ad0e4823e67e,00cee82e-e388-4dc7-919c-bc422ecbe99b,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,55.4,mL/min/{1.73_m2},2025-05-15,final
+83992e07-dbde-415d-bae1-ad0e4823e67e,a4408953-04e3-46e2-96ed-0aa6282d66fc,8480-6,Systolic blood pressure,systolic_bp_mmhg,132.0,mm[Hg],2025-04-24,final
+ed17a2ad-067d-4378-9021-23f3b6c1ac70,4b2fbb00-e1fe-493b-87a5-f07290a79cb6,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,5.6,%,2025-06-02,final
+ed17a2ad-067d-4378-9021-23f3b6c1ac70,8bbcc4f9-584a-4105-8f4a-219993d51fd6,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,47.9,mL/min/{1.73_m2},2024-09-03,final
+ed17a2ad-067d-4378-9021-23f3b6c1ac70,82e8fbc8-3391-4602-a4fc-28ae1ac21875,8480-6,Systolic blood pressure,systolic_bp_mmhg,168.7,mm[Hg],2024-11-10,final
+b9627cb7-a4c6-4770-9b21-2dcc12c0e323,05f3c247-28ea-4fd8-a95a-307a2ad846b6,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,6.1,%,2025-07-05,final
+b9627cb7-a4c6-4770-9b21-2dcc12c0e323,3e17d395-7dcf-4dc2-b19d-f9eea6181959,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,110.2,mL/min/{1.73_m2},2025-04-14,final
+b9627cb7-a4c6-4770-9b21-2dcc12c0e323,09b87b2a-286d-450a-a847-622b722b4df1,8480-6,Systolic blood pressure,systolic_bp_mmhg,124.1,mm[Hg],2024-08-15,final
+50bbf82e-28f7-4016-a848-1ad89df964cf,1e30dc94-5d68-4c90-a37c-2cfcc6e70547,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,5.0,%,2025-09-06,final
+50bbf82e-28f7-4016-a848-1ad89df964cf,93ebc8ee-495e-4af9-9061-e7b20e5d01ba,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,25.7,mL/min/{1.73_m2},2025-01-15,final
+50bbf82e-28f7-4016-a848-1ad89df964cf,bd917626-8df4-4d3b-8a1d-60c003ddb0b4,8480-6,Systolic blood pressure,systolic_bp_mmhg,132.9,mm[Hg],2025-10-19,final
+2d802662-35d1-45d4-b1ba-621d9008dd90,8dc96fa8-2b3d-4828-9913-152afca92d56,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,7.5,%,2024-10-26,final
+2d802662-35d1-45d4-b1ba-621d9008dd90,2a18d7e5-fb8e-44a4-92f7-f819aaaf4d94,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,44.6,mL/min/{1.73_m2},2025-10-04,final
+2d802662-35d1-45d4-b1ba-621d9008dd90,37660a44-230f-4ec5-ae92-e2bc92a813d2,8480-6,Systolic blood pressure,systolic_bp_mmhg,93.6,mm[Hg],2025-10-29,final
+03d5bd3e-23e0-42eb-9743-5c06221d436d,75b51469-e737-4578-b202-56b713d5b534,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,9.5,%,2024-07-12,final
+03d5bd3e-23e0-42eb-9743-5c06221d436d,49016121-ed89-4fe5-a149-52521de26240,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,65.7,mL/min/{1.73_m2},2025-01-01,final
+03d5bd3e-23e0-42eb-9743-5c06221d436d,64a84408-5cdd-4cb9-87a9-b05a6ff9d3d6,8480-6,Systolic blood pressure,systolic_bp_mmhg,90.8,mm[Hg],2024-05-13,final
+5376a6be-3c44-4f6c-b656-6dc42099dac2,5c8dc4ed-15a9-40ef-9b13-d5423a85bffb,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,7.8,%,2024-08-08,final
+5376a6be-3c44-4f6c-b656-6dc42099dac2,64d36443-40ed-4a4e-adf4-6a5fea7031d9,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,90.4,mL/min/{1.73_m2},2025-09-07,final
+5376a6be-3c44-4f6c-b656-6dc42099dac2,81f0ff72-b51c-4dbb-9d93-0cfa62880394,8480-6,Systolic blood pressure,systolic_bp_mmhg,178.5,mm[Hg],2025-11-16,final
+99bba5ef-025f-4a38-acf3-91353c6f00bb,44b154b8-d8f5-48ae-909b-3478cbd96336,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,6.5,%,2024-08-06,final
+99bba5ef-025f-4a38-acf3-91353c6f00bb,ee1baed7-4ab1-4582-927a-57e1ec3400d0,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,41.1,mL/min/{1.73_m2},2025-11-09,final
+99bba5ef-025f-4a38-acf3-91353c6f00bb,0ceb922f-40df-4ffd-9ce2-3892655f1044,8480-6,Systolic blood pressure,systolic_bp_mmhg,108.3,mm[Hg],2025-02-14,final
+eb2c8481-cdba-43a3-bfee-7ba40eee055c,8851ecc2-380f-4ab2-b5df-c12b13afbc3a,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,hba1c_pct,9.3,%,2024-07-11,final
+eb2c8481-cdba-43a3-bfee-7ba40eee055c,f9dae0c9-bc6f-4f44-af2f-4e38c874fc2c,33914-3,Glomerular filtration rate/1.73 sq M.predicted,egfr_ml_min,36.2,mL/min/{1.73_m2},2024-11-23,final
+eb2c8481-cdba-43a3-bfee-7ba40eee055c,25540fd1-e88a-472c-9784-d7e00771c2e3,8480-6,Systolic blood pressure,systolic_bp_mmhg,139.7,mm[Hg],2025-05-26,final
